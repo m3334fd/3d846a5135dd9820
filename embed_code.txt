@@ -1,0 +1,10 @@
+Video URL:
+https://m3334fd.github.io/player/?list=https://raw.githubusercontent.com/m3334fd/3d846a5135dd9820/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://m3334fd.github.io/player/?list=https://raw.githubusercontent.com/m3334fd/3d846a5135dd9820/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English): https://user-images.dizzyhost.tech/subtitles/e3ad30ddcf4f152cc3de3d69433014c4.ass
+  - eng (English [MTBB]): https://user-images.dizzyhost.tech/subtitles/6577e506f4d17baf5dca4af14361ccd2.ass
+  - eng (English Forced [MTBB]): https://user-images.dizzyhost.tech/subtitles/13b0bdecf8b64c05e7dcdba0d391d2e9.ass
